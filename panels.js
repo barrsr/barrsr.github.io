@@ -90,7 +90,7 @@ const css = `
 const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
 const research = [
-  {w:'A1', y:'2026', t:'A fair test inside one specimen', d:'Testing a therapy on human tissue usually means comparing different donors, and donors vary widely. On a platform engineered from human donor tissue, I showed that each specimen\'s two eyes behave alike, so the comparison can happen inside a single specimen, where the only difference is the treatment.', s:'First author, Frontiers in Ophthalmology'},
+  {w:'A1', y:'2026', t:'A fair test inside one specimen', d:'Testing a therapy on human tissue usually means comparing different donors, and donors vary widely. On a platform engineered from human donor tissue, I showed that each specimen\'s two eyes behave alike, so the comparison can happen inside a single specimen, where the only difference is the treatment.', s:'First author, <a href="https://doi.org/10.3389/fopht.2026.1917720" target="_blank" rel="noopener">Frontiers in Ophthalmology</a>'},
   {w:'A2', y:'2026', t:'Seeing force', d:'Gene therapies are delivered with injections under the retina, where a little too much force can damage the tissue. I led development of a hydrogel that changes color under pressure, so a trainee can see how hard they\'re pressing while they inject.', s:'Presenting author, ASRS 2026'},
   {w:'A3', y:'2025', t:'Scaling a cell-free therapy', d:'Tiny vesicles released by heart cells can help an injured heart heal without transplanting the cells themselves, but making enough of them has been a hurdle. I scaled them from human heart organoids to large-animal dose and found that nanowires raised their output 3.5-fold.', s:'Oral, Society for Biomaterials 2025'},
   {w:'B1', y:'2023', t:'More repair from fewer cells', d:'Heart-cell transplants are limited by how many cells it takes to see a benefit. Nanowired human heart organoids restored more function to infarcted hearts at a 20-fold lower cell dose than comparable studies.', s:'Co-first author, <a href="https://pubmed.ncbi.nlm.nih.gov/37540743/" target="_blank" rel="noopener">Science Advances</a>'},
@@ -133,7 +133,7 @@ S.research = sheet('research', 'Research', 'Click a well to load it.', `
     <div class="readout" id="readout" aria-live="polite"></div>
   </div>
   <ul class="pubs" aria-label="Selected papers">
-    <li>Barrs RW, et al. Biological characterization and bilateral intraocular concordance of near real surgical specimens. <i>Frontiers in Ophthalmology</i> 2026.</li>
+    <li>Barrs RW, et al. Biological characterization and bilateral intraocular concordance of near real surgical specimens. <i>Frontiers in Ophthalmology</i> 2026. <a href="https://doi.org/10.3389/fopht.2026.1917720" target="_blank" rel="noopener">Frontiers</a></li>
     <li>Tan Y, Coyle RC, Barrs RW, et al. Nanowired human cardiac organoid transplantation enables highly efficient and effective recovery of infarcted hearts. <i>Science Advances</i> 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/37540743/" target="_blank" rel="noopener">PubMed</a></li>
     <li>Barrs RW, et al. Engineering a chemically defined hydrogel bioink for direct bioprinting of microvasculature. <i>Biomacromolecules</i> 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33332959/" target="_blank" rel="noopener">PubMed</a></li>
     <li>Barrs RW, et al. Biomaterials for bioprinting microvasculature. <i>Chemical Reviews</i> 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32867470/" target="_blank" rel="noopener">PubMed</a></li>
