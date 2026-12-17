@@ -99,6 +99,7 @@ const research = [
 ];
 const rcat = {A1:'Eye drug and gene delivery',A2:'Eye drug and gene delivery',A3:'Heart repair',B1:'Heart repair',B2:'Engineering tissue',B3:'Evaluating AI in biology'};
 const writing = [
+  ['Analysis','2026','Both grounds for FDA\u2019s second deramiocel letter were signposted in July','files/capricor-deramiocel-analysis.pdf?v=1'],
   ['MUSC News','2021','A matter of trust: Reengaging communities of color in clinical trials','https://web.musc.edu/about/news-center/2021/08/10/diversifying-clinical-trials'],
   ['EurekAlert!','2019','A new epigenetic brain defense against recurrence of opioid use','https://www.eurekalert.org/news-releases/980910'],
   ['MUSC News','2022','Preventing chemotherapy from overstaying its welcome','https://web.musc.edu/about/news-center/2022/04/06/chemotherapy-filter'],
