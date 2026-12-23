@@ -11,7 +11,7 @@ h1,.t{font-weight:700;font-size:17px;line-height:1;padding:0 6px;white-space:now
 main.w{display:flex;flex-direction:column;height:720px;height:min(720px,100svh - 56px)}.s{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:4px 0}
 .s::-webkit-scrollbar{width:17px}.s::-webkit-scrollbar-track{border-left:1px solid #000;background:conic-gradient(#aaa 25%,#fff 0 50%,#aaa 0 75%,#fff 0) 0 0/4px 4px}.s::-webkit-scrollbar-thumb{background:#fff;border:1px solid #000;border-right:0}
 summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
-.r{display:flex;gap:10px;align-items:flex-start;padding:7px 20px;text-decoration:none}.r svg{margin-top:4px}.r>:last-child{margin-left:auto;padding-left:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.r{display:flex;gap:10px;align-items:flex-start;padding:7px 20px;text-decoration:none}.r svg{margin-top:4px}.r>span:last-child{margin-left:auto;padding-left:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
 summary.r::before{content:"";flex:none;margin-top:6px;border:6px solid transparent;border-left:8px solid #000;border-right:0}details[open]>summary.r::before{transform:rotate(90deg)}
 .top{padding-left:38px}.r.e{padding-left:66px}.e>.r{padding-left:48px}
 small{display:block;font-size:14px;color:#555}
