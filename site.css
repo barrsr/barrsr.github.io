@@ -1,0 +1,29 @@
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"STIX Two Text";src:url(fonts/stix-two-text.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"STIX Two Text";src:url(fonts/stix-two-text-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+/* Archivo labels the building; STIX, a face made for scientific journals, does the reading. Yellow is the paint inside the letters. */
+:root{--wall:#e3e3e0;--ink:#141617;--soft:#4a4d4f;--paint:#f0b40c;--pad:clamp(20px,4.4vw,72px);--rail:clamp(190px,25vw,390px);--sans:Archivo,"Helvetica Neue",Arial,sans-serif;color-scheme:only light}
+*{box-sizing:border-box}html{background:var(--wall);scroll-padding-top:84px;-webkit-text-size-adjust:100%}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;color:var(--ink);font:400 1.1875rem/1.5 "STIX Two Text",Georgia,serif;-webkit-font-smoothing:antialiased}
+h2,h3,h4,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}.skip{position:fixed;left:0;top:-90px;z-index:9;background:var(--ink);color:#fff;padding:14px 20px}.skip:focus{top:0}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--paint);text-decoration-thickness:.14em;text-underline-offset:.17em}a:hover{background:var(--paint)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--wall);display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0 var(--pad);min-height:60px;font:600 1.0625rem/1 var(--sans)}
+header a{text-decoration-color:transparent;padding:12px 0}.me{font-weight:800}nav{display:flex;gap:clamp(16px,2.3vw,36px)}nav a[aria-current]{text-decoration-color:var(--paint)}header a:hover{background:none;text-decoration-color:var(--paint)}
+.view{position:relative;height:min(60vh,53vw);height:min(60svh,53vw);min-height:360px;overflow:hidden;background:#8fa3b4}.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 52%}.over{opacity:0;transition:opacity .28s ease-out}.over.on{opacity:1}
+figcaption{display:flex;align-items:center;gap:20px;padding:10px var(--pad) 0;font:500 1rem/1.3 var(--sans);min-height:54px}#when{font-variant-numeric:tabular-nums;min-width:17.5em}
+#hour{-webkit-appearance:none;appearance:none;width:min(320px,34vw);height:44px;margin:0;background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;cursor:grab}#hour::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--paint);border:3px solid var(--ink)}#hour::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--paint);border:3px solid var(--ink)}
+button{all:unset;cursor:pointer;font-weight:600;padding:10px 0;text-decoration:underline;text-decoration-color:var(--paint);text-decoration-thickness:.14em;text-underline-offset:.17em}button[hidden]{display:none}button:focus-visible{outline:3px solid var(--ink)}
+#intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px clamp(40px,7vw,120px);padding:clamp(44px,7vh,80px) var(--pad) clamp(64px,11vh,120px)}
+.lede{font-size:clamp(1.55rem,2.5vw,2.3rem);line-height:1.27;letter-spacing:-.008em;text-wrap:pretty}dl{display:grid;gap:20px;align-content:start}dt{font:700 1rem/1.3 var(--sans);margin-bottom:3px}.links{display:flex;flex-wrap:wrap;gap:4px 20px}
+section{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);padding:0 var(--pad) clamp(80px,14vh,150px);position:relative}section>i{position:absolute;top:0}
+h2{font:850 clamp(2.1rem,3.3vw,3.1rem)/.95 var(--sans);font-stretch:75%;letter-spacing:-.012em;position:sticky;top:92px;align-self:start}.body{max-width:46rem}
+h3{font:700 1.0625rem/1.3 var(--sans);color:var(--soft);margin:60px 0 20px}.body>h3:first-child{margin-top:9px}h4{font:600 1.3125rem/1.3 "STIX Two Text",Georgia,serif;letter-spacing:-.003em;text-wrap:pretty}
+article{margin-bottom:38px}article h4{font-size:1.625rem;line-height:1.18;margin-bottom:8px}.note{font-style:italic;color:var(--soft);margin-top:6px}
+.rows{display:grid;gap:26px}.rows li{display:grid;grid-template-columns:4.4rem minmax(0,1fr)}.yr{font:600 1rem/1.7 var(--sans);font-variant-numeric:tabular-nums}.rows p{color:var(--soft);margin-top:3px;font-size:1.0625rem}.rows p.note{margin-top:3px}.au{font-weight:700;color:var(--ink)}.after{margin-top:40px}
+.files{display:flex;flex-wrap:wrap;gap:12px 34px;font-size:1.3125rem;font-weight:600}.mail{font-size:clamp(1.5rem,2.9vw,2.5rem);line-height:1.2}
+@media(max-width:860px){header{display:block;padding:0}.me{display:none}html{scroll-padding-top:112px}nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 20px;padding:2px 20px}nav a{padding:14px 0;font-size:1rem}
+ #intro,section{display:block}dl{margin-top:36px}h2{position:static;margin-bottom:26px;font-size:2.6rem}body{font-size:1.125rem}}
+@media(max-width:700px){.view{height:auto;min-height:0;aspect-ratio:390/470;max-height:72svh;width:100%}.view img{object-position:50% 50%}figcaption{flex-wrap:wrap;gap:0 18px;padding-top:12px}#when{min-width:100%}#hour{flex:1;width:auto}.rows li{display:block}.links{gap:0 22px}.links a{line-height:44px}}
+@media(prefers-reduced-motion:reduce){.over{transition:none}}
+@media print{header,figure{display:none}section,#intro{display:block;padding:0 0 24pt}h2{position:static}}
